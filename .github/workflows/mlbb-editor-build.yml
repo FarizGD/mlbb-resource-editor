@@ -29,7 +29,7 @@ jobs:
           else
             echo "::warning::VorbisLib archive not yet installed in repository. APK will NOT contain native Custom Vorbis encoding."
           fi
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       - name: Build universal debug APK
         env:
           TERMUX_SPLIT_APKS_FOR_DEBUG_BUILDS: '0'
