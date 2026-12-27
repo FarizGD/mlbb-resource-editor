@@ -51,7 +51,7 @@ jobs:
           AAPT=$(find "${ANDROID_HOME:-/usr/local/lib/android/sdk}/build-tools" -name aapt -type f | sort -V | tail -n 1)
           test -x "$AAPT"
           "$AAPT" dump badging "$APK" | grep "package: name='com.farizgd.mlbbeditor'"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: MLBB-Editor-development-apk
           path: app/build/outputs/apk/debug/*.apk
